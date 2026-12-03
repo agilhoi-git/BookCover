@@ -1,0 +1,125 @@
+
+
+.book-cover {
+    width: 973px; 
+    height: 1500px; 
+    background: linear-gradient(to bottom, #333D85, #6FA1D4);
+    perspective: 500px;
+    position: center;
+    overflow:hidden;
+}
+
+div {
+    font-family: "Special Gothic Condensed One"; 
+}
+
+.top-title {
+    font-size: 400px;
+    color: #D6DC3C;
+    transform: rotateY(10deg);
+    position: relative;
+    margin-left: 5%;
+    margin-top: -10%;
+    margin-right:-5%;
+}
+
+.top-title span {
+    display: inline-block;
+    animation: sliceIn 1s ease-out forwards;
+}
+
+@keyframes sliceIn {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.main-title {
+    font-size: 450px;
+    color: #D6DC3C;
+    transform: rotateY(10deg);
+    position: relative;
+    margin-left: 25%;
+    margin-top: -20%;
+    margin-right:-5%;
+}
+
+
+
+
+.bestseller {
+    font-size: 50px;
+    color: white; 
+    position: relative;
+    left: 0; 
+    text-align: right;
+    margin-right: 20px;
+    letter-spacing: 8px;
+    top: 200px; 
+
+
+}
+.author{
+    font-size: 80px;
+    color: white; 
+    position: relative; 
+    text-align: right;
+    margin-right: 20px;
+    letter-spacing: 8px;
+    font-style: italic;
+    top: 220px; 
+}
+
+.foreword{
+    font-size: 20px;
+    color: white; 
+    position: relative; 
+    text-align: right;
+    margin-right: 20px;  
+    letter-spacing: 6px;
+    top: 220px; 
+}
+
+.quote{ 
+    font-size: 20px; 
+    color: white; 
+    position: relative; 
+    text-align: right;
+    margin-right: 20px;
+    letter-spacing: 2px; 
+    top: 300px;
+}
+
+@keyframes moveCloud {
+    from {
+        left: -200px;
+    }
+
+    to {
+        left: 100%;
+    }
+}
+
+.cloud img{
+    width: 700px;
+    position: absolute;
+    top: 40%;
+    left: 30%;
+    animation: moveCloud 20s linear infinite;
+}
+
+@keyframes moveCloud {
+    from {
+        left: -200px;
+    }
+
+    to {
+        left: 100%;
+    }
+}
